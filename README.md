@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/iim-nagpur-resume-template?ref=github)
 
-![IIM Nagpur Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25b4f-6197-77d9-8f36-ed0a8b39adfd/1796829788310.webp)
+![IIM Nagpur Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25b4f-6197-77d9-8f36-ed0a8b39adfd/1796829788310.webp)
 
 [Download the sample PDF](iim-nagpur-resume-template.pdf)
 
